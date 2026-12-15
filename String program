@@ -1,0 +1,10 @@
+
+str1 = input("Enter a string: ")
+
+print("Original String:", str1)
+print("Length:", len(str1))
+print("Uppercase:", str1.upper())
+print("Lowercase:", str1.lower())
+print("First Character:", str1[0])
+print("Reversed String:", str1[::-1])
+print("Replace:", str1.replace("a", "A"))
